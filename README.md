@@ -205,4 +205,4 @@ In adherence to national engineering integrity standards, the following architec
 ## 📜 Legal & Evidentiary Notice
 Designed to support evidentiary verification pursuant to **Section 63 of Bharatiya Sakshya Adhiniyam (BSA), 2023** (formerly Section 65B of Indian Evidence Act, 1872). All generated dossiers include digital witness signatures and verifiable cryptographic hash seals.
 
-Developed for the **Smart India Hackathon (SIH)**. All rights reserved.
+
